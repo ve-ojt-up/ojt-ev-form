@@ -1,5 +1,5 @@
 /* VE Hands on Practice & Industry Visit pre-information – service worker (offline + background sending). Bump VERSION whenever index.html changes. */
-var VERSION = 've-hop-iv-v3.0.0';
+var VERSION = 've-hop-iv-v3.1.0';
 var FILES = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', function (e) {
